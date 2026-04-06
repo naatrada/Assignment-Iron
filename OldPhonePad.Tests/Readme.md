@@ -23,6 +23,18 @@ A total of **42 test cases** are included, covering:
 
 ---
 
+## 🧪 Test Results
+
+All automated tests passed successfully.
+
+- Total tests: 42  
+- Passed: 42  
+- Failed: 0  
+
+The test suite includes coverage for valid inputs, invalid inputs, edge cases, and realistic scenarios.
+
+---
+
 ## 📂 Test Structure
 
 The test suite is organized into two main classes:
